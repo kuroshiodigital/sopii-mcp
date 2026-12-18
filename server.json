@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.kuroshiodigital/sopii",
+  "title": "Sopii Scheduling",
+  "description": "Remote MCP server for Sopii meeting polls, 1-on-1 booking links, calendar availability checks, and contact lookup with draft-first safety.",
+  "version": "0.1.0",
+  "websiteUrl": "https://sopii.kuroshiodigital.com",
+  "repository": {
+    "url": "https://github.com/kuroshiodigital/sopii-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sopii.kuroshiodigital.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {sopii_pat}",
+          "description": "Scoped Personal Access Token created at https://sopii.kuroshiodigital.com/app/account",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
