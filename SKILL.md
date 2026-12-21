@@ -1,6 +1,12 @@
 ---
 name: sopii-scheduling
-description: Connect Sopii (https://sopii.kuroshiodigital.com) over Remote MCP to check calendar availability, look up contacts, draft meeting polls and 1-on-1 booking links, and send or confirm meetings only after explicit user confirmation.
+description: Connect Sopii (https://sopii.kuroshiodigital.com) over Remote MCP to find open times in your Sopii working hours, look up contacts, draft meeting polls and 1-on-1 booking links, and send or confirm meetings only after explicit user confirmation.
+version: 0.1.0
+metadata:
+  openclaw:
+    requires:
+      env:
+        - SOPII_PAT
 ---
 
 # Sopii Scheduling (Remote MCP)
