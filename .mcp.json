@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sopii": {
+      "type": "http",
+      "url": "https://sopii.kuroshiodigital.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SOPII_PAT}"
+      }
+    }
+  }
+}
